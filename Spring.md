@@ -1,5 +1,5 @@
 # Spring 
-Spring é um framework open source para a plataforma Java. Trata-se de um framework não intrusivo, baseado nos padrões de projeto inversão de controle e injeção de dependência.
+Spring é o framework open source para a plataforma Java utilizado na API. Trata-se de um framework não intrusivo, baseado nos padrões de projeto inversão de controle e injeção de dependência.
 
 No Spring, o container se encarrega de instanciar classes de uma aplicação Java e definir as dependências entre elas através de um arquivo de configuração em formato XML, inferências do framework, o que é chamado de auto-wiring ou ainda anotações nas classes, métodos e propriedades. Dessa forma o Spring permite o baixo acoplamento entre classes de uma aplicação orientada a objetos.
 
