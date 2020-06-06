@@ -70,9 +70,11 @@ Foi escolhido o uso de *Sass* nesse projeto, com a sintasse *Scss*, pois ele é 
 
 Para saber mais sobre Sass, [visite o site e a documentação deles](https://sass-lang.com/).
 
-## Node.Js e arquivos de suporte
+## Node.js e arquivos de suporte
 
 No projeto é notável a existencia do arquivo *package.json*, que é um arquivo que lista as dependencias que uma aplicação node possui, isto é porque o Vue CLI precisa do Node para funcionar. No final, quando o projeto é buildado, o site se torna um site estático comum, sem a necessidade deste framework de back-end, mas enquanto o desenvolvedor está trabalhando no Antenas, é necessário a presença do Node para compilar, minimizar e fazer todo o trabalho de automatização necessário.
+
+(O Node é um pré-requisito para rodar o AntenasClient, [baixe-o no site oficial](https://nodejs.org/en/download/) e instale-o)
 
 Junto ao *package.json* é possível ver também outros arquivos na raiz como:
 
