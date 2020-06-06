@@ -22,7 +22,7 @@ Nós utilizamos a base que o Vue CLI nos oferece, mas com algumas melhorias que 
   | - views
 ```
 
-- **.circleci**: Esta pasta é responsável pelo CI do projeto, que será melhor explicado na parte de [DevOps](https://github.com/antena-dream-team/AntenasClient/wiki/DevOps).
+- **.circleci**: Esta pasta é responsável pelo CI do projeto, que será melhor explicado na parte de [DevOps](https://github.com/antena-dream-team/Antenas/wiki/DevOps).
 
 - **public**: É onde fica a base do projeto, o *index.html*, porém, não é nesta pasta onde fica o conteúdo do site em si, neste diretório é apenas onde fica a base para o Vue CLI, na hora de buildar o projeto, pegue e junte ao conteúdo.
 
@@ -30,19 +30,19 @@ Nós utilizamos a base que o Vue CLI nos oferece, mas com algumas melhorias que 
 
 - **src/assets**: Todos os arquivos estáticos (imagens, fontes, ...) se encontram neste diretório.
 
-- **src/components**: Todos os componentes Vue do projeto ficam localizados neste diretório. Esta é uma das pastas que precisam de uma atenção maior, por isso será desenvolvida em breve na parte de [Components](https://github.com/antena-dream-team/AntenasClient/wiki/Tecnologia#components).
+- **src/components**: Todos os componentes Vue do projeto ficam localizados neste diretório. Esta é uma das pastas que precisam de uma atenção maior, por isso será desenvolvida em breve na parte de [Components](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#components).
 
 - **src/helpers**: Neste pasta é localizado algumas funcionalidades globais que ajudam no desenvolvimento e no funcionamento da plataforma.
 
 - **src/router**: É onde é feita a configuração de rotas do projeto.
 
-- **src/scss**: Neste diretório é onde é localizado os estilos globais do projeto, ou seja, reset css, variáveis do sass, entre outros. Será explicado mais em outra parte da Wiki [o que é o Sass e como ele é aplicado no projeto](https://github.com/antena-dream-team/AntenasClient/wiki/Tecnologia#scss).
+- **src/scss**: Neste diretório é onde é localizado os estilos globais do projeto, ou seja, reset css, variáveis do sass, entre outros. Será explicado mais em outra parte da Wiki [o que é o Sass e como ele é aplicado no projeto](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#scss).
 
-- **src/services**: Este é outro diretório importante do projeto, onde ficam as integrações com o back-end, e ele será desenvolvido na parte de [Services](https://github.com/antena-dream-team/AntenasClient/wiki/Tecnologia#services).
+- **src/services**: Este é outro diretório importante do projeto, onde ficam as integrações com o back-end, e ele será desenvolvido na parte de [Services](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#services).
 
 - **src/store**: Neste diretório é onde ficam as stores e mutations utilizados pelo VueX. Para saber mais sobre VueX, [acesse sua documentação](https://vuex.vuejs.org/guide/).
 
-- **src/views**: Nesta pasta é onde esta localizado as páginas do projeto, e será explicado melhor na parte de [Views](https://github.com/antena-dream-team/AntenasClient/wiki/Tecnologia#views)
+- **src/views**: Nesta pasta é onde esta localizado as páginas do projeto, e será explicado melhor na parte de [Views](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#views)
 
 ## Views
 
