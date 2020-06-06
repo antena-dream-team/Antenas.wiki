@@ -29,27 +29,33 @@ Para visualizar o código fonte do projeto, acesse:
 
 3. [Spring](https://github.com/antena-dream-team/Antenas/wiki/Spring#spring)
 
-    2.1 [Spring Boot](https://github.com/antena-dream-team/Antenas/wiki/Spring#21-spring-boot)
+    3.1 [Spring Boot](https://github.com/antena-dream-team/Antenas/wiki/Spring#21-spring-boot)
 
-    2.2 [Spring Data](https://github.com/antena-dream-team/Antenas/wiki/Spring#22-spring-data)
+    3.2 [Spring Data](https://github.com/antena-dream-team/Antenas/wiki/Spring#22-spring-data)
 
-    2.3 [Spring Security](https://github.com/antena-dream-team/Antenas/wiki/Spring#23-spring-security)
+    3.3 [Spring Security](https://github.com/antena-dream-team/Antenas/wiki/Spring#23-spring-security)
 
 
 4. [DevOps](https://github.com/antena-dream-team/Antenas/wiki/DevOps#circleci)
 
-    3.1 [CircleCI (CI/CD)](https://github.com/antena-dream-team/Antenas/wiki/Devops#circleci)
+    4.1 [CircleCI (CI/CD)](https://github.com/antena-dream-team/Antenas/wiki/Devops#circleci)
 
-    3.2 [Sonar (Análise de Código)](https://github.com/antena-dream-team/Antenas/wiki/Devops#sonarcloud)
+    4.2 [Sonar (Análise de Código)](https://github.com/antena-dream-team/Antenas/wiki/Devops#sonarcloud)
 
-    3.3 [Testes unitários](https://github.com/antena-dream-team/Antenas/wiki/Devops#testes-unit%C3%A1rios)
+    4.3 [Testes unitários](https://github.com/antena-dream-team/Antenas/wiki/Devops#testes-unit%C3%A1rios)
 
-    3.4 [Continuous Integration](https://github.com/antena-dream-team/Antenas/wiki/Devops#ci)
+    4.4 [Continuous Integration](https://github.com/antena-dream-team/Antenas/wiki/Devops#ci)
 
-    3.5 [Continuous Delivery](https://github.com/antena-dream-team/Antenas/wiki/Devops#cd)
+    4.5 [Continuous Delivery](https://github.com/antena-dream-team/Antenas/wiki/Devops#cd)
 
-    3.6 [Comunicação do Time](https://github.com/antena-dream-team/Antenas/wiki/Devops#feedback-em-tempo-real-para-o-time-com-telegram--circleci)
+    4.6 [Comunicação do Time](https://github.com/antena-dream-team/Antenas/wiki/Devops#feedback-em-tempo-real-para-o-time-com-telegram--circleci)
 
 ---
 
-Caso ainda fique alguma dúvida sobre o projeto, envie-a para o e-mail **flromeiroc@gmail.com**.
+Caso ainda fique alguma dúvida sobre o projeto, entre em contato com qualquer um dos membros do projeto:
+
+- [Danielly Jardim](https://github.com/daniellygj)
+- [Fábio Romeiro](https://github.com/FabioRomeiro)
+- [Giovanna Xavier](https://github.com/giovannaxavierm)
+- [Mateus Machado](https://github.com/Mateusmsouza)
+- [Thiago Dias](https://github.com/ThiagoDisk)
