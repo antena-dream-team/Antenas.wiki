@@ -11,21 +11,21 @@ Para visualizar o código fonte do projeto, acesse:
 
     1.1. [Por que o projeto foi refeito?](https://github.com/antena-dream-team/Antenas/wiki/Conceito#por-que-o-projeto-foi-refeito)
 
-2. [Vue.Js](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#vuejs)
+2. [Vue.Js](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#vuejs)
 
-    2.1. [Estrutura de pastas](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#estrutura-de-pastas)
+    2.1. [Estrutura de pastas](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#estrutura-de-pastas)
 
-    2.2. [Views](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#views)
+    2.2. [Views](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#views)
 
-    2.3. [Components](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#components)
+    2.3. [Components](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#components)
 
-    2.4. [Services](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#services)
+    2.4. [Services](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#services)
 
-    2.5. [Scss](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#scss)
+    2.5. [Scss](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#scss)
 
-    2.6. [Node.Js e arquivos de suporte](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#nodejs-e-arquivos-de-suporte)
+    2.6. [Node.Js e arquivos de suporte](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#nodejs-e-arquivos-de-suporte)
 
-    2.7. [Scripts](https://github.com/antena-dream-team/Antenas/wiki/Tecnologia#scripts)
+    2.7. [Scripts](https://github.com/antena-dream-team/Antenas/wiki/Vue.js#scripts)
 
 3. [Spring](https://github.com/antena-dream-team/Antenas/wiki/Spring#spring)
 
